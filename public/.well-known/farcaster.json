@@ -1,0 +1,17 @@
+{
+  "accountAssociation": {
+    "header": "eyJmaWQiOjAsInR5cGUiOiJjdXN0b2R5Iiwia2V5IjoiMHgwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwIn0",
+    "payload": "eyJkb21haW4iOiJwZXJkYW5hLWJ1YmJsZS1zdG9ybS1nYW1lLWZhcmNlc3Rlci14aS52ZXJjZWwuYXBwIn0",
+    "signature": "MHgwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAw"
+  },
+  "frame": {
+    "version": "1",
+    "name": "Bubble Storm",
+    "iconUrl": "https://perdana-bubble-storm-game-farcester-xi.vercel.app/images/heart.2a5b2b14654ad1c48346.png",
+    "homeUrl": "https://perdana-bubble-storm-game-farcester-xi.vercel.app",
+    "splashImageUrl": "https://perdana-bubble-storm-game-farcester-xi.vercel.app/images/heart.2a5b2b14654ad1c48346.png",
+    "splashBackgroundColor": "#1a1a2e",
+    "webhookUrl": "https://perdana-bubble-storm-game-farcester-xi.vercel.app/api/webhook"
+  }
+}
+
