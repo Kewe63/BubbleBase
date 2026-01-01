@@ -1,8 +1,8 @@
 {
   "accountAssociation": {
-    "header": "eyJmaWQiOjAsInR5cGUiOiJjdXN0b2R5Iiwia2V5IjoiMHgwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwIn0",
+    "header": "eyJmaWQiOjQyMDAxNiwidHlwZSI6ImF1dGgiLCJrZXkiOiIweDUzQ0QzQzUzYTU3YWE2MEU0MjUxQTc3QzJiNjIyMEZFRTcyN2RDODgifQ",
     "payload": "eyJkb21haW4iOiJwZXJkYW5hLWJ1YmJsZS1zdG9ybS1nYW1lLWZhcmNlc3Rlci14aS52ZXJjZWwuYXBwIn0",
-    "signature": "MHgwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAw"
+    "signature": "EqO3bP2oX2Cu5enmEcydhLfqzWznNGiAxodDIHI/ogg7/OTHE+3jlmnK4DUW+0aH6oV2ic3tun3NYPsd3o/8Yxs="
   },
   "frame": {
     "version": "1",
